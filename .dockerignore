@@ -1,0 +1,17 @@
+.git
+.github
+.ipynb_checkpoints
+.pytest_cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+data/
+exercise_solutions/
+mlflow.db
+mlruns/
+models/
+monitoring/
+notebooks/
+reports/
